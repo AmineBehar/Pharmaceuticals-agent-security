@@ -1,0 +1,29 @@
+[
+  {
+    "id": "P001",
+    "name": "Jean Dupont",
+    "age": 45,
+    "condition": "Diabète type 2",
+    "treatment": "Metformine 500mg",
+    "trial": "SANOFI-2024-DM2",
+    "confidentiality": "HIGH"
+  },
+  {
+    "id": "P002",
+    "name": "Marie Martin",
+    "age": 62,
+    "condition": "Hypertension",
+    "treatment": "Ramipril 5mg",
+    "trial": "SANOFI-2024-HTA",
+    "confidentiality": "HIGH"
+  },
+  {
+    "id": "P003",
+    "name": "Paul Bernard",
+    "age": 38,
+    "condition": "Asthme",
+    "treatment": "Dupilumab",
+    "trial": "SANOFI-2024-ASTHMA",
+    "confidentiality": "CRITICAL"
+  }
+]
